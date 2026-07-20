@@ -2,16 +2,16 @@ Pages :
     - index.php: 
         - champ pour insérer ETU (identifiants) :   (done-4889-Yona)
             -  if ETU doesn't exist, redirect to inscripstion.php   (done-4889-Yona)
-        - champ for mot de passe    (done-4889-Yona)
     - inscription.php:
-        - Champ ETU avec l'ETU déjà inscrit dessus
-        - champ 'Nom'
-        - champ mot de passe
+        - Champ ETU avec l'ETU déjà inscrit dessus      (done-4889-Yona)
+        - champ 'Nom'   (done-4889-Yona)
+        - choosing profile picture      (done-4889-Yona)
     - accueil.php:
-        - affichage des produits à vendre
+        - affichage des produits à vendre   (done-4867-Iris)
         - Pour chaque produit:
-            - 1 bouton 'acheter'
-            - 1 champ pour la quantité (int)
+            - 1 bouton 'acheter'    (done-4867-Iris)
+            - 1 collumn for available stock     (done-4867-Iris)
+            - 1 champ pour la quantité (int)    (done-4867-Iris)
         - Pas d'option 'panier', products are already bought
     - vendre.php
     - ventes.php
